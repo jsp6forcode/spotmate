@@ -2242,7 +2242,7 @@ Data: ${JSON.stringify({ name: s.name, area: s.area, category: CATS[s.cat].label
           ${tab('map', 'Explore')}${tab('events', 'Events')}${tab('markets', 'Markets')}${tab('plan', `Saved${plan.length ? ` (${plan.length})` : ''}`)}${tab('about', 'About')}<a href="https://www.instagram.com/tinytripsvan/" target="_blank" rel="noopener" aria-label="Tiny Trips on Instagram" title="Instagram @tinytripsvan" class="shrink-0 px-2 sm:px-3 py-1.5 sm:py-2 rounded-md text-white/90 hover:bg-white/15 flex items-center">${igIcon}</a>
         </nav>
       </div>
-      <a href="https://commons.wikimedia.org/wiki/File:Stanley_Seawall.jpg" target="_blank" rel="noopener" class="absolute right-3 bottom-1.5 text-[8px] leading-none text-white/95 hover:text-white underline-offset-2 ">Photo: bobanny · Public domain</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Sythen,_L%C3%B6wenzahn_auf_einer_Wiese_--_2020_--_6977.jpg" target="_blank" rel="noopener" class="absolute right-3 bottom-1.5 text-[8px] leading-none text-white/95 hover:text-white underline-offset-2 ">Photo: Dietmar Rabich · CC BY-SA 4.0</a>
     </header>`;
   }
 

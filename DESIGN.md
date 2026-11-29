@@ -204,7 +204,7 @@ Breakpoints: 640px (`sm`) and 768px (`md`).
 
 ## Elevation & Depth
 
-Soft lift on content, flat everywhere else. Place cards and dialogs float on wide, low-opacity neutral shadows tinted with the dark ink colour; hover deepens the shadow rather than moving the card. Sections in the place window are unboxed: a hairline rule above each heading, no fill and no shadow. The photo hero uses an even Forest Night scrim (56–62%, Night Floor 62–76% in dark mode) so white text reads over the bright sky and water.
+Soft lift on content, flat everywhere else. Place cards and dialogs float on wide, low-opacity neutral shadows tinted with the dark ink colour; hover deepens the shadow rather than moving the card. Sections in the place window are unboxed: a hairline rule above each heading, no fill and no shadow. The photo hero uses an even neutral black scrim (38–50% in light mode, Night Floor 62–76% in dark mode) so white text reads over the bright sky and water.
 
 ### Shadow Vocabulary
 - **Card rest** (`box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.07)`): place cards and empty-state panels.
@@ -251,7 +251,7 @@ Plain and firm.
 - **Focus:** 2px Inlet Teal ring; no outline glow.
 
 ### Hero Photo
-A real, recognisable Metro Vancouver outing, never generic stock: the Stanley Park seawall with the Lions Gate Bridge and North Shore mountains (bobanny, Wikimedia Commons, public domain). No identifiable faces and no company logos as the subject. The credit links to the Commons file page, and the same photo is the link-preview image. Hero text is full white, not faded: re-measure contrast at 375–1920px in both themes whenever the photo, crop or scrim changes.
+A bright, cheerful yellow photo: a meadow of yellow dandelions and fluffy seed heads (Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0), chosen by the user on 2026-11-28 ("not Vancouver is fine, yellow and cute"), replacing the Stanley Park seawall photo. No identifiable faces and no company logos as the subject. The credit links to the Commons file page, and the same photo is the link-preview image. Hero text is full white, not faded: re-measure contrast at 375–1920px in both themes whenever the photo, crop or scrim changes.
 
 ### Navigation
 Top tabs inside the hero (Explore, Events, Markets, Saved, About, Instagram): white text on a translucent Forest Night (25%) plate over the photo, the active tab a solid white pill with dark text. The filter bar follows the hero and scrolls with the page. A round teal back-to-top button sits bottom right on long scrolls. Keyboard focus inside the hero is a white 2px outline, because teal disappears on the scrimmed photo.
