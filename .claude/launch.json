@@ -8,6 +8,12 @@
       "port": 8765
     },
     {
+      "name": "spotmate-alt",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "tools/serve.ps1", "-Port", "8767"],
+      "port": 8767
+    },
+    {
       "name": "bisoop",
       "runtimeExecutable": "powershell",
       "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "D:/claude/bisoop/tools/serve.ps1", "-Port", "8766"],
