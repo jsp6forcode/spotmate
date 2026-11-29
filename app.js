@@ -2371,8 +2371,10 @@ Data: ${JSON.stringify({ name: s.name, area: s.area, category: CATS[s.cat].label
   eventRow(ev, compact = false) {
     const spot = ev.spotId && byId(ev.spotId), photo = this.eventPhoto(ev);
     return `
-      <div id="ev-${esc(ev.id)}" class="flex gap-3 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-[0_1px_2px_rgba(15,23,42,.04),0_4px_16px_rgba(15,23,42,.07)]   ">
-        ${photo ? `<div class="shrink-0 flex flex-col gap-2 items-center">${eventDate(ev)}<div class="w-16 h-16 sm:w-24 sm:h-24 rounded-lg overflow-hidden">${this.cover({ name: ev.name, photo }, 'h-full')}</div></div>` : eventDate(ev)}
+      <div id="ev-${esc(ev.id)}" class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 shadow-[0_1px_2px_rgba(15,23,42,.04),0_4px_16px_rgba(15,23,42,.07)]   ">
+        ${photo ? this.cover({ name: ev.name, photo }, 'h-44 sm:h-52') : ''}
+        <div class="flex gap-3 p-4">
+        ${eventDate(ev)}
         <div class="flex-1 min-w-0">
           <p class="font-brand font-bold leading-snug">${esc(ev.name)}${ev.forParents ? ` ${PARENTS_BADGE}` : ''}${RARE_EVENT.includes(ev.type) ? ' <span class="ml-1 ' + TAG_PILL + '">Few days only</span>' : ''}</p>
           <p class="text-sm text-slate-600 dark:text-slate-300">${esc(eventHours(ev))} · ${esc(eventWhen(ev))}</p>
@@ -2384,6 +2386,7 @@ Data: ${JSON.stringify({ name: s.name, area: s.area, category: CATS[s.cat].label
             ${spot ? `<button data-act="open" data-val="${spot.id}" class="inline-flex items-center py-2 text-violet-700 dark:text-violet-300 text-left">See ${esc(spot.name)} →</button>` : ''}
             <button data-act="shareev" data-val="${esc(ev.id)}" class="inline-flex items-center py-2 text-slate-600 dark:text-slate-300">${this.state.shareMsg && this.state.shareMsg.id === ev.id ? esc(this.state.shareMsg.text) : 'Share'}</button>
           </p>
+        </div>
         </div>
       </div>`;
   }
