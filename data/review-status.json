@@ -1,13 +1,21 @@
 {
-  "checkedAt": "2026-11-01",
-  "checked": 635,
+  "checkedAt": "2026-12-02",
+  "checked": 646,
   "inactive": {
+    "aldor": "temporarily closed",
+    "mountainair": "temporarily closed",
     "capilanoriverhatchery": "temporarily closed",
     "burnabycentralrailway": "temporarily closed",
+    "westhamislandherbfarm": "temporarily closed",
     "mundyparkpool": "temporarily closed",
     "fraservalleyheritagerail": "temporarily closed",
     "southarmoutdoorpool": "temporarily closed",
-    "silverbrookfarm": "temporarily closed"
+    "ladneroutdoorpool": "temporarily closed",
+    "tavesfarms": "temporarily closed",
+    "willowviewfarms": "temporarily closed",
+    "silverbrookfarm": "temporarily closed",
+    "peteyspumpkinpatch": "temporarily closed",
+    "greendaleacreschilliwack": "temporarily closed"
   },
   "lowFamily": {
     "brentwoodcommunityresour": "below the Google rating or review minimum",
