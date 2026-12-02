@@ -2,59 +2,6 @@
   "note" : "Seasonal reasons to go now, checked against official or organizer pages. Dates can change, so check the source before you go.",
   "tags" : [
     {
-      "about" : "Salmon return to local rivers and hatcheries in fall.",
-      "emoji" : "🐟",
-      "from" : "2026-09-20",
-      "id" : "salmonrun",
-      "label" : "SalmonRun",
-      "spots" : {
-        "capilanoriver" : {
-          "source" : "https://www.pac.dfo-mpo.gc.ca/sep-pmvs/hatcheries-ecloseries/capilano-eng.html",
-          "why" : "Late-run coho are still returning in November. The Capilano River Hatchery has free underwater viewing windows."
-        },
-        "capilanoriverhatchery" : {
-          "source" : "https://www.pac.dfo-mpo.gc.ca/sep-pmvs/hatcheries-ecloseries/capilano-eng.html",
-          "why" : "Late-run coho are still returning in November. The hatchery has free viewing windows."
-        },
-        "hydecreekhatchery" : {
-          "source" : "https://psf.ca/blog/salmon-spotting-tricities/",
-          "start" : "2026-10-01",
-          "why" : "Chum return to Hyde Creek in October and November and coho in November. Park at Hyde Creek Recreation Centre and follow the creek trail, with lookouts and a footbridge, to the hatchery."
-        },
-        "inletpark" : {
-          "source" : "https://psf.ca/blog/salmon-spotting-tricities/",
-          "start" : "2026-10-01",
-          "why" : "Chum return to Noons Creek in October and November and coho in November. Family-friendly trails and a creekside boardwalk lead to the Noons Creek Hatchery next door."
-        },
-        "kanaka" : {
-          "source" : "https://metrovancouver.org/services/regional-parks/park/kanaka-creek-regional-park",
-          "start" : "2026-10-10",
-          "why" : "Chum and coho return to the creek in fall. Look for them near the Bell-Irving Hatchery."
-        },
-        "tynehead" : {
-          "source" : "https://psf.ca/blog/salmon-spotting-metro-vancouver/",
-          "start" : "2026-10-01",
-          "why" : "Adult coho, chum and Chinook return to the Serpentine River here from October to December."
-        },
-        "hoycreekhatchery" : {
-          "source" : "https://www.coquitlam.ca/991/Salmon-Come-Home",
-          "start" : "2026-10-01",
-          "why" : "Chum return from early October to mid-November and coho from late October to mid-December."
-        },
-        "hockadaypark" : {
-          "source" : "https://psf.ca/blog/salmon-spotting-tricities/",
-          "start" : "2026-10-01",
-          "why" : "Chum return to the Coquitlam River from early October to mid-November and coho from late October to mid-December. There is a family-friendly viewing area by the water."
-        },
-        "littlecampbellriverh" : {
-          "source" : "https://psf.ca/blog/salmon-spotting-metro-vancouver/",
-          "start" : "2026-10-01",
-          "why" : "Coho, steelhead and chinook can be seen from October to January. A free, wheelchair accessible nature trail follows the river."
-        }
-      },
-      "to" : "2026-11-30"
-    },
-    {
       "about" : "Local ski hills open when the snow arrives.",
       "emoji" : "⛷️",
       "from" : "2026-09-20",
@@ -110,5 +57,5 @@
       "to" : "2027-01-10"
     }
   ],
-  "updatedAt" : "2026-11-28"
+  "updatedAt" : "2026-12-01"
 }
