@@ -206,7 +206,23 @@
     { "id": "dandpak-holidaysale-2026", "type": "sale", "icon": "🥜", "name": "Dan-D Pak Holiday Outlet Sale", "area": "Delta (Annacis Island)",
       "venue": "1545 Cliveden Ave, Delta", "lat": 49.1669, "lng": -122.9637, "spotId": null,
       "schedule": { "from": "2026-12-07", "to": "2026-12-13", "hoursText": "Mon-Fri 9am-5pm, Sat-Sun 10am-3pm" },
-      "summary": "Holiday outlet sale on nuts, dried fruit and snacks", "source": "https://ilovesamplesales.com/vancouversamplesales" }
+      "summary": "Holiday outlet sale on nuts, dried fruit and snacks", "source": "https://ilovesamplesales.com/vancouversamplesales" },
+    { "id": "wce-santatrain-2026", "type": "festival", "icon": "🚆", "name": "West Coast Express Santa Train", "area": "Mission to Downtown",
+      "venue": "West Coast Express, Mission City to Waterfront Station", "lat": 49.2857, "lng": -123.1117, "spotId": null,
+      "schedule": { "weekdays": [6], "from": "2026-12-05", "to": "2026-12-12", "hoursText": "Leaves Mission 10am, arrives Waterfront 11:15am. Return leaves Waterfront 4pm" },
+      "summary": "Free return ride for a new, unwrapped toy per person (cash donations also taken), with Santa photos at Waterfront's North Pole Station. Board at any West Coast Express station: Port Haney 10:19, Maple Meadows 10:25, Pitt Meadows 10:29, Port Coquitlam 10:39, Coquitlam Central 10:45, Moody Centre 10:50am", "source": "https://www.translink.ca/santatrain" },
+    { "id": "britannia-santa-2026", "type": "festival", "icon": "🎅", "name": "A Magic Haul-iday at Britannia Mine Museum", "area": "Britannia Beach",
+      "venue": "Britannia Mine Museum (1 Forbes Way, Britannia Beach)", "lat": 49.6231, "lng": -123.204, "spotId": null,
+      "schedule": { "weekdays": [6, 0], "from": "2026-12-05", "to": "2026-12-13", "start": "10:00", "end": "15:00", "hoursText": "Dec 5, 6, 12 and 13, 10am-3pm. Free, no booking needed" },
+      "summary": "Free visit with Santa (bring your own camera), a hot drink and treat, letters to Santa, gold panning and the lower-site exhibits. Underground tour and BOOM! show need regular admission", "source": "https://www.britanniaminemuseum.ca/pages/a-magic-haul-iday" },
+    { "id": "mission-candlelight-2026", "type": "festival", "icon": "🕯️", "name": "Mission Candlelight Parade", "area": "Mission",
+      "venue": "Downtown Mission (First Ave)", "lat": 49.1338, "lng": -122.3037, "spotId": null,
+      "schedule": { "from": "2026-12-05", "to": "2026-12-05", "start": "18:00", "end": "20:00", "hoursText": "Pre-parade activities 3-5pm, parade at 6pm" },
+      "summary": "Free 40th annual evening parade with lit-up floats and Santa through downtown Mission", "source": "https://www.missionchamber.bc.ca/candlelight-parade/" },
+    { "id": "cpkc-holidaytrain-2026", "type": "festival", "icon": "🚂", "name": "CPKC Holiday Train", "area": "Pitt Meadows / Port Coquitlam",
+      "venue": "Port Coquitlam: Kingsway Ave between Mary Hill Rd and Wilson Ave", "lat": 49.2611, "lng": -122.774, "spotId": null,
+      "schedule": { "from": "2026-12-19", "to": "2026-12-20", "hoursText": "Pitt Meadows (Harris Rd & Advent Rd) Sat Dec 19, 9:05-9:35pm. Port Coquitlam Sun Dec 20, 6:45-7:15pm, pre-train fun 4-6:30pm at the Port Coquitlam Community Centre" },
+      "summary": "Free concert from a train covered in holiday lights, with Sam Roberts Band and Owen Riegling. Bring food or cash for the food bank", "source": "https://www.portcoquitlam.ca/explore-poco/events/winter-city/cpkc-holiday-train" }
 
   ]
 }

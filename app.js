@@ -2818,10 +2818,11 @@ Data: ${JSON.stringify({ name: s.name, area: s.area, category: CATS[s.cat].label
   // data/news.json에서 오늘이 until 이전인 것만, 리콜 → 건강 → 무료 순. 요약은 우리 말로, 출처 링크를 꼭 달아요. spotId가 있으면 그 장소 창을 여는 링크도
   newsSection() {
     // (2026-11-20, 사용자: 아이와 여행·이동에 필요한 소식 위주로) 이동 소식(페리·도로·대중교통·공항·여행 용품 리콜)이 먼저, 그다음 나들이(무료)·건강
-    const today = vanDate(0), order = { ferry: 0, road: 1, transit: 2, flight: 3, gear: 4, recall: 5, free: 6, health: 7 };
-    const list = NEWS.filter(n => n && n.title && (!n.until || n.until >= today)).sort((a, b) => (order[a.type] ?? 9) - (order[b.type] ?? 9) || (b.date || '').localeCompare(a.date || '')).slice(0, 6);
+    // (2026-12-01, 사용자: 안전·정부 정책·아이 관련 알아야 할 것도) 안전(safety) → 건강 → 학교(school) → 돈·혜택(money) 을 이동 소식 다음, 무료 나들이 앞에. 8개까지
+    const today = vanDate(0), order = { ferry: 0, road: 1, transit: 2, flight: 3, gear: 4, recall: 5, safety: 6, health: 7, school: 8, money: 9, free: 10 };
+    const list = NEWS.filter(n => n && n.title && (!n.until || n.until >= today)).sort((a, b) => (order[a.type] ?? 99) - (order[b.type] ?? 99) || (b.date || '').localeCompare(a.date || '')).slice(0, 8);
     if (!list.length) return '';
-    const badge = { ferry: ['Ferries', TAG_NEUTRAL], road: ['Roads', TAG_NEUTRAL], transit: ['Transit', TAG_NEUTRAL], flight: ['Flights', TAG_NEUTRAL], gear: ['Travel gear recall', 'border-rose-300 text-rose-700 dark:border-rose-400/50 dark:text-rose-300'], recall: ['Recall', 'border-rose-300 text-rose-700 dark:border-rose-400/50 dark:text-rose-300'], health: ['Health', TAG_NEUTRAL], free: ['Free', TAG_NEUTRAL] };
+    const badge = { ferry: ['Ferries', TAG_NEUTRAL], road: ['Roads', TAG_NEUTRAL], transit: ['Transit', TAG_NEUTRAL], flight: ['Flights', TAG_NEUTRAL], gear: ['Travel gear recall', 'border-rose-300 text-rose-700 dark:border-rose-400/50 dark:text-rose-300'], recall: ['Recall', 'border-rose-300 text-rose-700 dark:border-rose-400/50 dark:text-rose-300'], health: ['Health', TAG_NEUTRAL], safety: ['Safety', 'border-amber-300 text-amber-800 dark:border-amber-400/50 dark:text-amber-300'], school: ['School', TAG_NEUTRAL], money: ['Benefits', TAG_NEUTRAL], free: ['Free', TAG_NEUTRAL] };
     const item = n => { const [label, cls] = badge[n.type] || ['News', 'border-slate-300 text-slate-600']; const sp = n.spotId && byId(n.spotId); return `
         <li class="py-3 border-b border-slate-200 dark:border-slate-700 sm:border-0">
           <div class="flex items-center gap-2"><span class="inline-block px-2 py-0.5 rounded-md border text-[11px] sm:text-xs font-semibold ${cls}">${label}</span>${n.date ? `<span class="text-xs text-slate-400 dark:text-slate-500">${esc(shortDate(n.date))}</span>` : ''}</div>

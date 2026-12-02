@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-20",
-  "note": "Good to know this month (under the map). Focus: travelling and getting around with kids (ferries, roads, transit, flights, travel gear), then outings. Only this month's news from official sources; summaries are our own words. Old standing policies (e.g. 2021 free transit for kids) don't belong here. 'until' = last day to show. Types: ferry, road, transit, flight, gear, free, health.",
+  "updatedAt": "2026-12-01",
+  "note": "Good to know this month (under the map). Focus: travelling and getting around with kids (ferries, roads, transit, flights, travel gear), then outings. Only this month's news from official sources; summaries are our own words. Old standing policies (e.g. 2021 free transit for kids) don't belong here. 'until' = last day to show. Types: ferry, road, transit, flight, gear, recall, safety, health, school, money, free. Safety, school and money items: this month's official info parents should know (holiday safety, school breaks, benefit dates).",
   "items": [
     {
       "id": "bcferries-holiday-saver-2026",
@@ -19,6 +19,42 @@
       "date": "2026-11-20",
       "until": "2027-03-31",
       "source": { "name": "Government of BC", "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/winter-tire-and-chain-up-routes" }
+    },
+    {
+      "id": "translink-nye-free-2026",
+      "type": "transit",
+      "title": "Free transit on New Year's Eve",
+      "summary": "Transit across the TransLink system is free from 5 pm Thu Dec 31 until 5 am Fri Jan 1, paid for by ICBC, so families can get to celebrations and home again without driving. Late-night service details are still to come.",
+      "date": "2026-12-01",
+      "until": "2027-01-01",
+      "source": { "name": "TransLink", "url": "https://www.translink.ca/rider-guide/holiday-guide" }
+    },
+    {
+      "id": "hc-holiday-gift-safety-2026",
+      "type": "safety",
+      "title": "Holiday gifts: watch for button batteries and small magnets",
+      "summary": "Musical cards, light-up clothes and flameless candles often run on button batteries, and some toys for older kids have small, strong magnets. Both can badly hurt a young child who swallows them. Pick toys for your child's age and keep battery compartments screwed shut.",
+      "date": "2026-12-01",
+      "until": "2026-12-31",
+      "source": { "name": "Health Canada", "url": "https://www.canada.ca/en/health-canada/services/home-safety/tips-holiday-safety.html" }
+    },
+    {
+      "id": "vsb-winter-break-2026",
+      "type": "school",
+      "title": "Winter break: last school day is Fri Dec 18",
+      "summary": "Vancouver schools break from Dec 21 and kids go back Mon Jan 4. Surrey's break also starts Dec 21. Other districts can differ, so check your school's calendar when planning trips.",
+      "date": "2026-12-01",
+      "until": "2026-12-18",
+      "source": { "name": "Vancouver School Board", "url": "https://www.vsb.bc.ca/page/5022/calendars" }
+    },
+    {
+      "id": "ccb-dec-early-2026",
+      "type": "money",
+      "title": "Canada Child Benefit comes early: Fri Dec 11",
+      "summary": "The December payment lands on Dec 11 instead of around the 20th, and related provincial benefits are paid with it. The next one is Jan 20. Deposits can take a few days to show up.",
+      "date": "2026-12-01",
+      "until": "2026-12-11",
+      "source": { "name": "Government of Canada", "url": "https://www.canada.ca/en/services/benefits/calendar.html" }
     },
     {
       "id": "vag-free-friday-dec",
