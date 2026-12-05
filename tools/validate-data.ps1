@@ -80,7 +80,9 @@ if ($noHours.Count) { Ok "영업시간 없는 스팟 $($noHours.Count)곳 (행�
 # ── 검색 추세 ──
 $t = Load 'trends-weekly.json'
 if (-not $t) { Err 'trends-weekly.json 이 없어요' } else {
-  CheckAge 'trends-weekly.json' $t.updatedAt
+  # app.js에서 트렌드를 꺼 뒀으면(TRENDS_ON = false) 사이트에 안 쓰이니 날짜만 안내로 보여주고 실패로 치지 않아요 (사용자, 2026-12-05)
+  $trendsOn = (Get-Content (Join-Path $root 'app.js') -Raw -Encoding UTF8) -match 'const\s+TRENDS_ON\s*=\s*true'
+  if ($trendsOn) { CheckAge 'trends-weekly.json' $t.updatedAt } else { Ok "트렌드가 꺼져 있어서(TRENDS_ON = false) trends-weekly.json 날짜($(S $t.updatedAt))는 검사하지 않아요" }
   $series = Props $t.series; $daily = Props $t.daily
   if (-not $series.Count) { Err 'series 가 비었어요' }
   $wl = @($series | ForEach-Object { @($_.Value.v).Count } | Sort-Object -Unique)
