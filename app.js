@@ -2986,7 +2986,10 @@ Data: ${JSON.stringify({ name: s.name, area: s.area, category: CATS[s.cat].label
   sheetCard(s) {
     const g = CAT_GROUPS[kindGroup(s)], saved = this.state.plan.includes(s.id), o = this.origin();
     let hrs = ''; try { hrs = dayHours(s, vanDate(0)) || ''; } catch (e) {}
-    const where = [s.area, o ? fmtDist(km(o, s)).split(' · ')[0] : ''].filter(Boolean).map(esc).join(' · ');
+    // 부모 리뷰(Tiny Trips) 별점이 있으면 지역 줄 맨 앞에 ★ 평균 (리뷰 수) (사용자, 2026-12-04). 리뷰가 없는 곳은 아무것도 안 보여요
+    const st = this.state.reviewsOn && this.reviewStats(s.id);
+    const rate = st ? `<span class="text-slate-800 dark:text-slate-100" title="${esc(plural(st.n, 'parent review'))}"><span class="text-amber-500" aria-hidden="true">★</span> <span class="font-semibold">${st.avg.toFixed(1)}</span> <span class="text-slate-500 dark:text-slate-400">(${st.n})</span><span class="sr-only"> from ${esc(plural(st.n, 'parent review'))}</span></span>` : '';
+    const where = [rate, ...[s.area, o ? fmtDist(km(o, s)).split(' · ')[0] : ''].filter(Boolean).map(esc)].filter(Boolean).join(' · ');
     const meta = [isKid(s) ? kidProfile(s).agesText : '', s.price && !/^free$/i.test(s.price) ? s.price : ''].filter(Boolean).map(esc).join(' · ');
     return `<article data-sheet="${esc(s.id)}" class="relative snap-center shrink-0 w-[calc(100vw-3rem)] max-w-[22rem] flex gap-3 p-2.5 rounded-2xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 shadow-[0_2px_6px_rgba(15,23,42,.12),0_8px_24px_rgba(15,23,42,.18)] outline outline-2 -outline-offset-2 outline-transparent">
       <button data-act="open" data-val="${esc(s.id)}" class="absolute inset-0 z-[1] rounded-2xl" aria-label="Open ${esc(s.name)}"></button>
