@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-09",
   "note": "Good to know this month (under the map). Focus: travelling and getting around with kids (ferries, roads, transit, flights, travel gear), then outings. Only this month's news from official sources; summaries are our own words. Old standing policies (e.g. 2021 free transit for kids) don't belong here. 'until' = last day to show. Types: ferry, road, transit, flight, gear, recall, safety, health, school, money, free. Safety, school and money items: this month's official info parents should know (holiday safety, school breaks, benefit dates).",
   "items": [
+    {
+      "id": "hc-shein-rattle-teether-recall-2026",
+      "type": "recall",
+      "title": "Recall: baby rattle and teether set sold on SHEIN",
+      "summary": "A 7-piece pastel rattle and teether set has small parts that can come loose, a choking risk for babies and kids under 3. 336 sets were sold in Canada from July 2025 to July 2026. Stop using it, throw it away, and contact SHEIN for a refund.",
+      "date": "2026-12-07",
+      "until": "2026-12-31",
+      "source": { "name": "Health Canada", "url": "https://recalls-rappels.canada.ca/en/alert-recall/baby-rattle-and-teether-toy-set-recalled-due-choking-hazard" }
+    },
     {
       "id": "bcferries-holiday-saver-2026",
       "type": "ferry",
@@ -55,16 +64,6 @@
       "date": "2026-12-01",
       "until": "2026-12-11",
       "source": { "name": "Government of Canada", "url": "https://www.canada.ca/en/services/benefits/calendar.html" }
-    },
-    {
-      "id": "vag-free-friday-dec",
-      "type": "free",
-      "title": "Free night at the Vancouver Art Gallery, Fri Dec 4",
-      "summary": "Free for everyone 4–8 pm on the first Friday of the month. Kids and youth 18 and under are free any day. Reserve a spot ahead; walk-ins depend on space.",
-      "date": "2026-11-19",
-      "until": "2026-12-04",
-      "spotId": "vag",
-      "source": { "name": "Vancouver Art Gallery", "url": "https://www.vanartgallery.bc.ca/free/" }
     },
     {
       "id": "vpl-fraserview-holiday-puppets-2026",
