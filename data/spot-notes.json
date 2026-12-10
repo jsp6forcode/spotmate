@@ -581,7 +581,7 @@
     },
     "cliffwalk" : {
       "items" : [
-        "Part of Capilano Suspension Bridge Park: an elevated pathway that winds high above the canyon. The park is open daily (10am–8pm from Oct 9 during Canyon Frights) and runs a free shuttle. Admission covers the whole park; kids 5 and under are free."
+        "Part of Capilano Suspension Bridge Park: an elevated pathway that winds high above the canyon. During Canyon Lights (to Jan 10) the park is open 11am–10pm with last entry at 9pm, closed Dec 25. It runs a free shuttle. Admission covers the whole park; kids 5 and under are free."
       ],
       "source" : "https://www.capbridge.com/"
     },
@@ -992,7 +992,7 @@
     },
     "fraservalleyheritagerail" : {
       "items" : [
-        "Weekend rides ran May 2 to September 26 and the regular rides are closed for the rest of 2026. Electric Express (Christmas) tickets go on sale October 15, and the Monster Express Halloween train is sold out.",
+        "Regular rides are done for 2026 and the 2027 season starts in May. The Electric Express Christmas train is sold out.",
         "Trains leave from Cloverdale Station at Hwy 10 and 176A Street, behind the Clydesdale Inn."
       ],
       "source" : "https://fvhrs.org/"
@@ -1254,7 +1254,7 @@
     },
     "hillcrest" : {
       "items" : [
-        "The leisure pool is closed for repairs Oct 5–7, 2026. Public skating and kids’ swim lessons run here too."
+        "Public skating and kids’ swim lessons run here too."
       ],
       "source" : "https://vancouver.ca/parks-recreation-culture/hillcrest-aquatic-centre.aspx"
     },
@@ -2027,7 +2027,7 @@
     },
     "playland" : {
       "items" : [
-        "Playland is closed for the season, but rides, attractions, games and food are part of Fright Nights admission. Fright Nights is a scary haunt, recommended for ages 13 and up (not for young kids)."
+        "Playland is closed for the season and reopens in 2027."
       ],
       "source" : "https://www.pne.ca/playland/"
     },
@@ -2600,7 +2600,7 @@
     },
     "treetopsadventure" : {
       "items" : [
-        "Part of Capilano Suspension Bridge Park: a rainforest walkway through the treetops. The park is open daily (10am–8pm from Oct 9 during Canyon Frights) and has Cap Kids activities and a free shuttle. Admission covers the whole park; kids 5 and under are free."
+        "Part of Capilano Suspension Bridge Park: a rainforest walkway through the treetops. During Canyon Lights (to Jan 10) the park is open 11am–10pm with last entry at 9pm, closed Dec 25. It has Cap Kids activities and a free shuttle. Admission covers the whole park; kids 5 and under are free."
       ],
       "source" : "https://www.capbridge.com/"
     },
@@ -2655,8 +2655,8 @@
     },
     "vancouverpolicemuseumarc" : {
       "items" : [
-        "Open Thursday to Saturday 10am–5pm and Sunday 12–5pm, closed Monday to Wednesday and statutory holidays. Friends & Family Forensics offers hands-on forensics activities.",
-        "The last day at 240 East Cordova is October 31, and the museum reopens in mid-November at a new location with elevator access. The current heritage building has 4 steps outside and 2.5 flights of stairs inside, with no wheelchair access."
+        "Closed Monday to Wednesday and on statutory holidays. Friends & Family Forensics offers hands-on forensics activities.",
+        "Take the elevators behind the spiral staircase in the Woodward's atrium up to level 2. New displays are still being added into 2027."
       ],
       "source" : "https://vancouverpolicemuseum.ca/"
     },
@@ -2949,7 +2949,7 @@
     },
     "kensingtoncomplex" : {
       "items" : [
-        "Kensington Arena holds public skating sessions, including a Halloween Ghouls & Goblins Public Skate on Oct 25, 2026. Check the City of Burnaby for the skating schedule."
+        "Kensington Arena holds public skating sessions. Check the City of Burnaby for the skating schedule."
       ],
       "source" : "https://www.burnaby.ca/halloween"
     },

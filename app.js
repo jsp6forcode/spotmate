@@ -10,9 +10,11 @@ const KIDS_ONLY = true;
 const KINDS = [
   ['water', 'Spray park', /spray park$|^spray|splash|wading|water ?park|water play/i, 'kid', 'bps'],
   ['play', 'Playground', /(?<!indoor )playground|tot lot|adventure play/i, 'kid', 'bps'],
-  ['rides', 'Rides & amusements', /(?<!rainbow )\bplayland\b|amusement park|fun ?park|miniature railway|burnaby central railway/i, 'kid', 'ps'],
+  // Fun Fun Park(Surrey)는 놀이공원이 아니라 동네 공원이라서 "fun fun park"는 빼요 (2026-12-08 검증)
+  ['rides', 'Rides & amusements', /(?<!rainbow )\bplayland\b|amusement park|(?<!fun )fun ?park|miniature railway|burnaby central railway/i, 'kid', 'ps'],
   ['indoorplay', 'Indoor play', /indoor play(ground)?|play (centre|center|caf)|jungle|kidtropolis|play ?zone|fun ?land|bounce|fun centre/i, 'kid', 'bps'],
-  ['gym', 'Kids gym', /gymnastics|parkour|kids gym|ninja|tumble|\bg force gym|my gym|movement centre/i, 'kid', 'ps'],
+  // 서커스 학교(트라피즈·실크·텀블링)도 아이 체육관으로 봐요. 안 그러면 기본 '도시 풍경' 사진이 붙어요 (2026-12-08 검증)
+  ['gym', 'Kids gym', /gymnastics|parkour|kids gym|ninja|tumble|\bg force gym|my gym|movement centre|circus/i, 'kid', 'ps'],
   ['trampoline', 'Trampoline park', /trampoline|extreme air/i, 'kid', 'ps'],
   ['active', 'Active play', /climb|boulder|parkour|gymnastics|ninja|kids gym|\bair park/i, 'kid', 'ps'],
   ['games', 'Games', /laser|escape|\bvr\b|go-kart|kart track|bowling/i, 'kid', 's'],
@@ -20,6 +22,8 @@ const KINDS = [
   ['arcade', 'Arcade & mini golf', /arcade|claw|mini golf|mini putt/i, 'kid', 'ps'],
   ['golf', 'Golf', /golf (cent(re|er)|course|club)|(?<!mini)golf$/i, 'both', 'ps'],
   ['wheels', 'Bike & skate', /bike park|bike (skills|terrain)|bmx|pump ?track|skate ?park/i, 'kid', 's'],
+  // "Recreation & Arts Centre"는 미술 공방이 아니라 수영장이 있는 렉센터예요 (2026-12-09)
+  ['rec', 'Rec centre', /recreation (&|and) arts cent/i, 'both', 'bps'],
   ['arts', 'Arts & crafts', /pottery|art studio|arts centre|(?<!& )cultural cent|craft|paint/i, 'kid', 'ps'],
   ['shop', 'Kids shop', /\btoys?\b|baby nook|book ?(store|shop)|kinder books/i, 'family', 'bps'],
   ['library', 'Library', /librar(y|ies)/i, 'both', 'bps'],
@@ -27,12 +31,12 @@ const KINDS = [
   ['rec', 'Rec centre', /recreation|sports complex|community cent|leisure|ymca|family place|sportsplex/i, 'both', 'bps'],
   // 센터 이름에 쇼핑몰 단어(Town Centre, Oakridge)가 들어간 곳이 쇼핑몰 사진이 되지 않게, 쇼핑몰은 센터 다음에 판단해요
   ['mall', 'Shopping', /\bikea\b|kids market|\bmall\b|park royal|metropolis|coquitlam centre|richmond centre|town centre(?! park)|tsawwassen mills|oakridge|lansdowne|shopping/i, 'family', 'bps'],
-  ['museum', 'Museum', /olympic experience/i, 'family', 'ps'],
+  ['museum', 'Museum', /olympic experience|farm museum/i, 'family', 'ps'],
   ['rink', 'Ice rink', /ice rink|skating|arena|\bice\b|oval|canlan/i, 'both', 'ps'],
   // 단어 경계로 ("Branch"의 ranch, "Libraries"가 농장이 되지 않게). 농장은 아이 중심 활동에도 맞아요
   // 연어 부화장·새와 야생동물 보호구역·호박밭은 농장 사진 대신 그 장소에 맞는 사진을 써요 (사용자 요청, 2026-10-03)
   ['salmon', 'Salmon hatchery', /hatchery/i, 'both', 'bps'],
-  ['birds', 'Wildlife & birds', /raptor|heron|\bbirds?\b|wildlife|sanctuary|\bfen\b|slough|polder|marshes/i, 'both', 'bps'],
+  ['birds', 'Wildlife & birds', /raptor|heron|\bbirds?\b|wildlife|sanctuary|\bfen\b|slough|polder|marshes|wetlands?/i, 'both', 'bps'],
   ['pumpkin', 'Pumpkin patch', /pumpkin/i, 'both', 'bps'],
   ['berry', 'Berry farm', /berry farms?|u-pick berry/i, 'both', 'bps'],
   ['aquarium', 'Aquarium', /aquarium/i, 'family', 'bps'],
@@ -63,6 +67,7 @@ const STOCK_ON = true, stockPick = {}, stockUse = {};
 const STOCK_HINTS = [
   [/claw[- ]machine|\bclaw\b/i, 'arcade'],
   [/go-?kart|karting/i, 'games'],
+  [/inflatable/i, 'trampoline'],
 ];
 const STOCK = {
   trampoline: [[6571947, 'Tima Miroshnichenko'], [1739321, 'Jesus Perges']],

@@ -48,7 +48,9 @@ $sameOk = @(
   # 커뮤니티 센터 안(옆)의 도서관: 따로 운영하는 시설
   'kerrisdalecommunitycentr|vancouverpubliclibraryke2', 'renfrewparkcommunitycent|vancouverpubliclibraryre',
   # 동네 커뮤니티센터 (사용자 요청, 2026-10-01): 옆 공원·수영장·마을과는 따로
-  'stevestoncommunitycentre|steveston', 'wesburncommunitycentre|wesburn', 'douglasrecreationcentre|douglaspark', 'ladnercommunitycentre|ladneroutdoorpool'
+  'stevestoncommunitycentre|steveston', 'wesburncommunitycentre|wesburn', 'douglasrecreationcentre|douglaspark', 'ladnercommunitycentre|ladneroutdoorpool',
+  # 2026-12-08 검증: iona 핀이 강 건너(밴쿠버 Southlands)에 있어서 방파제 입구로 옮겼더니 ionabeach(해변 쪽)와 300 m 안이 됐어요. 같은 공원의 방파제 산책 vs 해변이라 일단 따로 두고, 합칠지는 사용자가 정해요
+  'iona|ionabeach'
 )
 $okSet = @{}; foreach ($p in $sameOk) { $a, $b = $p -split '\|'; $okSet["$a|$b"] = 1; $okSet["$b|$a"] = 1 }
 function Words($n) { @((NormName $n) -split ' ' | Where-Object { $_.Length -ge 4 -and $_ -notmatch '^(park|parks|centre|center|community|public|library|branch|playground|regional|beach|lake|trail|pool|outdoor|indoor|kids|family|bistro|kitchen|restaurant|grill|diner|cafe|house|west|north|south|east|vancouver|burnaby|richmond|surrey|coquitlam|langley|delta|the)$' }) }

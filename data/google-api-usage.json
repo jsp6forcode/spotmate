@@ -14,7 +14,7 @@
                                },
                    "2026-12":  {
                                    "Place Details Pro":  637,
-                                   "Text Search Enterprise + Atmosphere":  1
+                                   "Text Search Enterprise + Atmosphere":  235
                                }
                },
     "runs":  [
@@ -51,6 +51,13 @@
                      "tool":  "kids-check",
                      "calls":  {
                                    "Text Search Enterprise + Atmosphere":  1
+                               }
+                 },
+                 {
+                     "at":  "2026-12-08 23:39",
+                     "tool":  "discover short cities (one-off)",
+                     "calls":  {
+                                   "Text Search Enterprise + Atmosphere":  234
                                }
                  }
              ]
